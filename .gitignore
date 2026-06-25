@@ -25,7 +25,6 @@ yarn-error.*
 # Env
 .env*.local
 
-# Lockfiles (leave it to whoever runs the repro)
+# Lockfiles (pnpm-lock.yaml is committed to pin the repro)
 package-lock.json
 yarn.lock
-pnpm-lock.yaml

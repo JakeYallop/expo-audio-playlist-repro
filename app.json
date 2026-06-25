@@ -5,7 +5,9 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "platforms": ["ios"],
+    "platforms": [
+      "ios"
+    ],
     "ios": {
       "bundleIdentifier": "dev.repro.expoaudioplaylist",
       "infoPlist": {
@@ -14,6 +16,9 @@
         }
       }
     },
-    "plugins": ["expo-asset"]
+    "plugins": [
+      "expo-asset",
+      "expo-audio"
+    ]
   }
 }
