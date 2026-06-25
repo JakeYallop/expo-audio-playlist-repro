@@ -5,16 +5,15 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "platforms": ["ios"],
     "ios": {
-      "supportsTablet": true,
       "bundleIdentifier": "dev.repro.expoaudioplaylist",
       "infoPlist": {
         "NSAppTransportSecurity": {
           "NSAllowsArbitraryLoads": true
         }
       }
-    }
+    },
+    "plugins": ["expo-asset"]
   }
 }

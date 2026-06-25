@@ -13,7 +13,11 @@ const SOURCES = [
 ];
 
 export default function App() {
-  const playlist = useAudioPlaylist({ sources: SOURCES, loop: "none" });
+  const playlist = useAudioPlaylist({
+    sources: SOURCES,
+    loop: "none",
+    updateInterval: 10,
+  });
   const status = useAudioPlaylistStatus(playlist);
 
   // Log every distinct native status change + every trackChanged event.
@@ -31,7 +35,8 @@ export default function App() {
         isLoaded: s.isLoaded,
       });
     });
-    // This listener NEVER fires on iOS — that's the bug.
+    // trackChanged fires once for the first auto-advance (0 -> 1) but never
+    // again — playback stalls at track 1 and never advances to 2. That's the bug.
     const trackSub = playlist.addListener("trackChanged", (d) =>
       console.log("[trackChanged]", d),
     );
