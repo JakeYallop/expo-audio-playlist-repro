@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "expo-audio-playlist-repro",
+    "slug": "expo-audio-playlist-repro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dev.repro.expoaudioplaylist",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "android": {
+      "package": "dev.repro.expoaudioplaylist",
+      "usesCleartextTraffic": true
+    }
+  }
+}
