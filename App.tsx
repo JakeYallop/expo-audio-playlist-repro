@@ -7,9 +7,9 @@ import { useAudioPlaylist, useAudioPlaylistStatus } from "expo-audio";
 // Mixed schemes on purpose: the bug reproduces regardless of http vs https.
 // (samplelib.com serves these over both http and https.)
 const SOURCES = [
-  { uri: "https://download.samplelib.com/mp3/sample-3s.mp3" }, // ~3s, https
-  { uri: "http://download.samplelib.com/mp3/sample-6s.mp3" }, // ~6s, plain http
-  { uri: "https://download.samplelib.com/mp3/sample-9s.mp3" }, // ~9s, https
+  { uri: "https://download.samplelib.com/mp3/sample-3s.mp3" },
+  { uri: "https://download.samplelib.com/mp3/sample-5s.mp3" },
+  { uri: "https://download.samplelib.com/mp3/sample-9s.mp3" },
 ];
 
 export default function App() {
@@ -33,7 +33,7 @@ export default function App() {
     });
     // This listener NEVER fires on iOS — that's the bug.
     const trackSub = playlist.addListener("trackChanged", (d) =>
-      console.log("[trackChanged]", d)
+      console.log("[trackChanged]", d),
     );
     return () => {
       statusSub.remove();

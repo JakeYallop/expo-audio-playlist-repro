@@ -6,6 +6,7 @@
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "platforms": ["ios"],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "dev.repro.expoaudioplaylist",
@@ -14,10 +15,6 @@
           "NSAllowsArbitraryLoads": true
         }
       }
-    },
-    "android": {
-      "package": "dev.repro.expoaudioplaylist",
-      "usesCleartextTraffic": true
     }
   }
 }

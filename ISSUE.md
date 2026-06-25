@@ -1,6 +1,6 @@
 # `expo-audio`: `useAudioPlaylist` does not auto-advance — `currentIndex` / `trackChanged` never fire when a track finishes (iOS, SDK 55)
 
-### Summary
+## Summary
 
 When using `useAudioPlaylist` with a queue of multiple sources and the default
 `loop: 'none'`, the playlist plays the **first** track but never advances to the
@@ -24,7 +24,7 @@ A runnable repository for this MRE is available here: <!-- TODO: add repo URL --
 
 ### Which package versions
 
-```
+```sh
 expo:       ~55.0.23
 expo-audio: ~55.0.14   (also reproduces on 55.0.8)
 react:       19.2.0
@@ -167,7 +167,7 @@ export default function App() {
 Track 0 plays for ~3s, finishes, and playback stops. `currentIndex` stays `0`
 and `trackChanged` never logs:
 
-```
+```text
 [status] { currentIndex: 0, trackCount: 3, playing: false, didJustFinish: false, isLoaded: false }
 [status] { currentIndex: 0, trackCount: 3, playing: true,  didJustFinish: false, isLoaded: true  }
 [status] { currentIndex: 0, trackCount: 3, playing: false, didJustFinish: true,  isLoaded: true  }
